@@ -1,0 +1,8 @@
+/build/
+/.cache/
+/.idea/
+/.qtcreator/
+CMakeLists.txt.user*
+*.user
+*.autosave
+*.pro.user
